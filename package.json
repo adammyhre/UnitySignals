@@ -1,0 +1,11 @@
+{
+ "name": "com.gitamend.unitysignals",
+ "version": "0.1.0",
+ "displayName": "Unity Signals",
+ "description": "Fine-grained reactive Signals for Unity with Computed, Effect, AsyncEffect, batching, and ObservableCollections integration.",
+ "unity": "2022.1",
+ "author": {
+ "name": "Git Amend",
+ "url": "https://github.com/adammyhre"
+ }
+}
